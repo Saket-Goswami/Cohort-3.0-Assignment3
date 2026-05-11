@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SunMall – Grilled Potato Chips</title>
+  <link rel="stylesheet" href="style.css" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito:wght@400;600;700;800;900&family=Chewy&display=swap"
+    rel="stylesheet"
+  />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════
+       NAVBAR
+  ══════════════════════════════════════ -->
+  <nav class="navbar">
+
+    <!-- LOGO -->
+    <div class="logo">
+      <img src="logo.png" alt="SunMall Logo" class="logo-img" />
+    </div>
+
+    <!-- NAV LINKS -->
+    <ul class="nav-links">
+      <li><a href="#" class="active">HOME</a></li>
+      <li><a href="#">ABOUT</a></li>
+      <li><a href="#">CHIPS</a></li>
+      <li><a href="#">SERVICES</a></li>
+      <li><a href="#">CONTACT</a></li>
+    </ul>
+
+    <!-- SEARCH + CART -->
+    <div class="nav-right">
+      <div class="search-bar">
+        <span class="search-icon">🔍</span>
+        <input type="text" placeholder="Search for chips..." />
+      </div>
+      <div class="cart-btn">
+        🛒
+        <span class="cart-badge">4</span>
+      </div>
+    </div>
+
+  </nav>
+
+  <!-- ══════════════════════════════════════
+       HERO  (3-column flex)
+  ══════════════════════════════════════ -->
+  <section class="hero">
+
+    <!-- ── LEFT ── -->
+    <div class="hero-left">
+      <div class="badge">⭐ 100% REAL INGREDIENTS</div>
+
+      <h1 class="hero-title">
+        EAT OUR <span class="green">GRILLED</span><br />POTATO CHIPS
+      </h1>
+
+      <p class="hero-sub">
+        Satisfying savory Chinese meat sauce chips<br />
+        without any hard-to-find ingredients.
+      </p>
+
+      <div class="hero-actions">
+        <button class="add-cart-btn">
+          <span class="btn-icon">🛒</span> ADD TO CART
+        </button>
+        <div class="qty-control">
+          <button class="qty-btn minus">−</button>
+          <div class="qty-divider"></div>
+          <span class="qty-num">2</span>
+          <div class="qty-divider"></div>
+          <button class="qty-btn plus">+</button>
+        </div>
+      </div>
+
+      <div class="hero-features">
+        <div class="feature-item">
+          <span class="feat-icon green-bg">🌿</span>
+          <div>
+            <strong>100% NATURAL</strong>
+            <p>No artificial flavors</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <span class="feat-icon orange-bg">🔥</span>
+          <div>
+            <strong>OVEN GRILLED</strong>
+            <p>Not fried</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <span class="feat-icon red-bg">❤️</span>
+          <div>
+            <strong>TASTY &amp; CRUNCHY</strong>
+            <p>Irresistible bite</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── CENTER (product bag) ── -->
+    <div class="hero-center">
+      <img
+        src="bag-potato-transparent.png"
+        alt="Too Yumm Veggie Stix – Sour Cream & Onion"
+        class="hero-bag-img"
+      />
+    </div>
+
+    <!-- ── RIGHT (side features) ── -->
+    <div class="hero-right">
+
+      <div class="side-feat">
+        <div class="side-icon si-chili">🌶️</div>
+        <div>
+          <strong>EXTRA CHILI</strong>
+          <p>Zha Jiang mian is crazy hot even when it's simplified</p>
+        </div>
+      </div>
+
+      <div class="side-feat">
+        <div class="side-icon si-beef">🥩</div>
+        <div>
+          <strong>BEEF FLAVOUR</strong>
+          <p>Comes with a lot extra energy calories and Oxizen</p>
+        </div>
+      </div>
+
+      <div class="side-feat">
+        <div class="side-icon si-smoke">💧</div>
+        <div>
+          <strong>SMOKEY SAUCE</strong>
+          <p>The meat sauce is kind of reminiscent of a Chinese.</p>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ══════════════════════════════════════
+       FLAVOURS BAR
+  ══════════════════════════════════════ -->
+  <section class="flavours-bar">
+
+    <!-- LABEL + ARROWS -->
+    <div class="flavours-label">
+      <h3>OUR TOP<br />FLAVOURS</h3>
+      <div class="label-line"></div>
+      <div class="arrow-btns">
+        <button class="arrow-btn">←</button>
+        <button class="arrow-btn">→</button>
+      </div>
+    </div>
+
+    <!-- CARDS -->
+    <div class="flavour-cards">
+
+      <!-- Card 1 – Black Barbecue (green bag) -->
+      <div class="flavour-card">
+        <div class="card-img-wrap cwrap-green">
+          <img src="bag-green.png" alt="Black Barbecue" class="card-bag-img" />
+        </div>
+        <div class="card-info">
+          <h4>BLACK BARBECUE</h4>
+          <div class="stars">★★★★★ <span>(4.8)</span></div>
+          <div class="price">$12.30</div>
+          <button class="order-btn">ORDER NOW →</button>
+        </div>
+      </div>
+
+      <!-- Card 2 – Mr. Potato (black bag) -->
+      <div class="flavour-card">
+        <div class="card-img-wrap cwrap-dark">
+          <img src="image 3.png" alt="Mr. Potato" class="card-bag-img" />
+        </div>
+        <div class="card-info">
+          <h4>MR. POTATO</h4>
+          <div class="stars">★★★★★ <span>(4.9)</span></div>
+          <div class="price">$15.89</div>
+          <button class="order-btn">ORDER NOW →</button>
+        </div>
+      </div>
+
+      <!-- Card 3 – Tom Yomm (orange bag) -->
+      <div class="flavour-card">
+        <div class="card-img-wrap cwrap-orange">
+          <img src="bag-orange.png" alt="Tom Yomm" class="card-bag-img" />
+        </div>
+        <div class="card-info">
+          <h4>TOM YOMM</h4>
+          <div class="stars">★★★★☆ <span>(4.7)</span></div>
+          <div class="price">$11.50</div>
+          <button class="order-btn">ORDER NOW →</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</body>
+</html>
